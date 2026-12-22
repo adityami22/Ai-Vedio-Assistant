@@ -1,0 +1,30 @@
+# ---------- UI ----------
+streamlit>=1.40.0
+
+# ---------- Audio input (YouTube / uploaded files) ----------
+yt-dlp>=2024.11.0
+pydub>=0.25.1
+imageio-ffmpeg>=0.5.1
+
+# ---------- Local Whisper (transcription + Hindi -> English translation) ----------
+openai-whisper>=20250625
+faster-whisper>=1.0.3
+
+# ---------- LangChain (LCEL) + Groq ----------
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-groq>=0.2.0
+langchain-text-splitters>=0.3.0
+
+# ---------- RAG: ChromaDB + HuggingFace embeddings ----------
+chromadb>=0.5.0
+langchain-chroma>=0.1.4
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+
+# ---------- Export (PDF / TXT) ----------
+fpdf2>=2.8.0
+
+# ---------- Utilities ----------
+python-dotenv>=1.0.0
+pydantic>=2.8.0
